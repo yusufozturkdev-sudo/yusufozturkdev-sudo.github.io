@@ -6,6 +6,7 @@ const EN_FAZLA = 6;
 
 function kur(kod: HTMLElement) {
   const kutu = kod.parentElement!;
+  const dil = kod.closest('[lang]')?.getAttribute('lang') === 'en' ? 'en' : 'tr';
   kutu.classList.add('terminal');
   const satir = (metin: string, komut = false) => {
     const s = document.createElement('span');
@@ -22,7 +23,7 @@ function kur(kod: HTMLElement) {
   etiket.className = 'imlec';
   const ad = document.createElement('span');
   ad.className = 'gizli';
-  ad.textContent = 'Terminale bir komut yaz';
+  ad.textContent = dil === 'en' ? 'Type a command' : 'Terminale bir komut yaz';
   const giris = document.createElement('input');
   Object.assign(giris, { type: 'text', autocomplete: 'off', spellcheck: false, maxLength: 80, enterKeyHint: 'send' });
   giris.setAttribute('autocapitalize', 'off');
@@ -38,7 +39,7 @@ function kur(kod: HTMLElement) {
     if (!yazilan) return;
     if (/^(clear|temizle)$/i.test(yazilan)) return gecmis.replaceChildren();
     const kayit = document.createElement('div');
-    kayit.append(satir(`$ ${yazilan}`, true), satir(cevapla(yazilan)));
+    kayit.append(satir(`$ ${yazilan}`, true), satir(cevapla(yazilan, dil)));
     gecmis.append(kayit);
     while (gecmis.children.length > EN_FAZLA) gecmis.firstElementChild!.remove();
   });

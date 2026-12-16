@@ -54,7 +54,10 @@ p, h1, h2, h3, ol, ul { margin: 0; }
 .ust a { text-decoration-color: transparent; color: var(--lamba); font-weight: 600; padding-block: .4rem; }
 .ust a:hover { color: #fff; text-decoration-color: #fff; }
 .yazi { padding-block: clamp(3.25rem, 12vh, 7.5rem) 0; }
-.yazi h1 { color: #fff; font-size: clamp(2.6rem, 1.5rem + 5.4vw, 4.75rem); line-height: 1.02; letter-spacing: -.032em; font-weight: 540; font-variation-settings: 'FLAR' 100; text-wrap: balance; margin-left: -.04em; view-transition-name: attr(data-yazi type(<custom-ident>), none); }
+.yazi h1, .ceviri > h2 { color: #fff; font-size: clamp(2.6rem, 1.5rem + 5.4vw, 4.75rem); line-height: 1.02; letter-spacing: -.032em; font-weight: 540; font-variation-settings: 'FLAR' 100; text-wrap: balance; margin: 0 0 0 -.04em; }
+.yazi h1 { view-transition-name: attr(data-yazi type(<custom-ident>), none); }
+.ceviri { margin-top: clamp(4rem, 11vh, 6.5rem); padding-top: clamp(3rem, 8vh, 4.5rem); border-top: 1px solid var(--cizgi); scroll-margin-top: 1rem; }
+.ceviri > h2 { font-size: clamp(2.1rem, 1.4rem + 3.4vw, 3.5rem); }
 .kunye { display: flex; flex-wrap: wrap; gap: 0 1.5rem; color: var(--sonuk); font-size: 1rem; margin-top: 1.4rem; }
 .metin { margin-top: clamp(2.5rem, 7vh, 4rem); font-size: clamp(1.1875rem, 1.1rem + .3vw, 1.3125rem); line-height: 1.72; hanging-punctuation: first; text-wrap: pretty; }
 .metin > * + * { margin-top: 1.35em; }
@@ -98,4 +101,4 @@ article .metin > p:last-child { color: #fff; font-weight: 500; }
   .terminal .imlec::before { animation: none; }
   .liste a { transition: none; }
 }
-@media print { :root { --zemin: #fff; --metin: #000; --golge: #eee; } .yazi h1, article .metin > p:last-child, .metin blockquote { color: #000; } .ust, .son, .terminal form { display: none; } }
+@media print { :root { --zemin: #fff; --metin: #000; --golge: #eee; } .yazi h1, .ceviri > h2, article .metin > p:last-child, .metin blockquote { color: #000; } .ust, .son, .terminal form { display: none; } }

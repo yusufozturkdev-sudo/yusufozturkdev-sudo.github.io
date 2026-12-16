@@ -19,3 +19,12 @@ test('bilinen komutlar', () => {
 test('yazılan metin olduğu gibi döner, HTML olarak yorumlanmaz', () => {
   assert.equal(cevapla('<img src=x onerror=alert(1)>'), '<img: command not found');
 });
+test('İngilizce terminal İngilizce cevap verir', () => {
+  assert.equal(cevapla('study', 'en'), 'study: command not found');
+  for (const g of ['read for 10 minutes', 'STUDY LINUX 25 MIN', 'ten minutes of english', 'walk half an hour']) assert.equal(cevapla(g, 'en'), 'ok, I know this one. go.', g);
+  assert.equal(cevapla('whoami', 'en'), 'guest');
+  assert.match(cevapla('sudo su', 'en'), /will be reported/);
+});
+test('nesne alanları komut sanılmaz', () => {
+  for (const g of ['constructor', '__proto__', 'sureli', 'toString']) assert.equal(cevapla(g), `${g}: command not found`);
+});

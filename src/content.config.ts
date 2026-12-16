@@ -13,4 +13,10 @@ const yazilar = defineCollection({
   }),
 });
 
-export const collections = { yazilar };
+// İngilizcesi olan yazılar: src/yazilar-en içinde aynı adla durur, yazının altında gösterilir.
+const ingilizce = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/yazilar-en' }),
+  schema: z.object({ baslik: z.string() }),
+});
+
+export const collections = { yazilar, ingilizce };

@@ -67,3 +67,13 @@ test('paylaşım görselinde yazı kenardan taşmıyor', () => {
     for (const y of ['ust', 'alt', 'sol', 'sag']) assert.ok(b[y] >= 40, `${a}: ${y} kenarında yalnızca ${b[y]} piksel kaldı`);
   }
 });
+test('İngilizce çeviriler bir yazıya bağlı ve sayfada görünüyor', () => {
+  for (const a of readdirSync('src/yazilar-en')) {
+    const y = a.slice(0, -3);
+    assert.ok(existsSync(`src/yazilar/${a}`), `${a} için Türkçe yazı yok`);
+    if (!yazilar.includes(y)) continue;
+    const h = oku(`dist/${y}/index.html`);
+    assert.match(h, /<article[^>]+id="english"[^>]+lang="en"/);
+    assert.match(h, /href="#english"/);
+  }
+});

@@ -29,6 +29,8 @@ Yazılardaki terminal gerçekten çalışır. `ders çalış` yazınca tanımaz,
 
 Birkaç dakika içinde yayında olur. Paylaşım görseli, RSS ve site haritası kendiliğinden hazırlanır. Yazı bitmediyse başına `taslak: true` ekle, yayına çıkmaz.
 
+İngilizcesini eklemek için aynı adla `src/yazilar-en` içine bir dosya koy, başına yalnızca `baslik:` yaz. Yazının altında kendiliğinden görünür.
+
 Terminal koymak için kod bloğunun adını `terminal` yap:
 
     ```terminal
@@ -52,6 +54,7 @@ npm test          # derlenen siteyi denetler
 | Yer | Ne işe yarar |
 |---|---|
 | `src/yazilar/` | Yazılar |
+| `src/yazilar-en/` | İngilizce çeviriler |
 | `src/site.ts` | Ad, tanıtım cümlesi, bağlantılar |
 | `src/styles/genel.css` | Bütün görünüm |
 | `public/isik.js` | Son yazıya göre ışığı hesaplar |
@@ -71,7 +74,7 @@ A personal blog in Turkish, built with Astro and hosted on GitHub Pages.
 
 **Idea.** The site has no colour, only light. It is fully lit for 14 days after a new post, then slowly dims until day 60. Older posts are dimmer than newer ones. Text never drops below 4.5:1 contrast. The first row of the list always says "tomorrow", which is a joke from the first post. The terminal inside posts works: it rejects vague commands and accepts ones with a duration.
 
-**New post.** Add a Markdown file to `src/yazilar` with `baslik` (title), `ozet` (summary) and `tarih` (date), then push. The share image, RSS feed and sitemap are generated. `taslak: true` keeps a draft out of the site.
+**New post.** Add a Markdown file to `src/yazilar` with `baslik` (title), `ozet` (summary) and `tarih` (date), then push. The share image, RSS feed and sitemap are generated. `taslak: true` keeps a draft out of the site. An English translation goes to `src/yazilar-en` under the same file name and appears below the Turkish text.
 
 **Run it.** Node.js 22.12 or newer: `npm install`, `npm run dev`, `npm run build`, `npm test`.
 

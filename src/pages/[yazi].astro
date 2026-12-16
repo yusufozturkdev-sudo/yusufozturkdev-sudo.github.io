@@ -1,5 +1,5 @@
 ---
-import { render } from 'astro:content';
+import { getEntry, render } from 'astro:content';
 import Sayfa from '../layouts/Sayfa.astro';
 import { SITE, yazilariGetir, tarihYaz, isoGun, sureYaz } from '../site';
 
@@ -9,15 +9,23 @@ export async function getStaticPaths() {
 }
 const { yazi, yeni, eski } = Astro.props;
 const { Content } = await render(yazi);
+const ingilizce = await getEntry('ingilizce', yazi.id);
+const Ingilizce = ingilizce && (await render(ingilizce)).Content;
 ---
 <Sayfa baslik={yazi.data.baslik} aciklama={yazi.data.ozet} gorsel={`/og/${yazi.id}.png`} tur="article" tarih={yazi.data.tarih}>
   <header class="govde ust"><a href="/">{SITE.ad}</a></header>
   <main id="icerik" class="govde">
     <article class="yazi">
       <h1 data-yazi={yazi.id}>{yazi.data.baslik}</h1>
-      <p class="kunye"><time datetime={isoGun(yazi.data.tarih)}>{tarihYaz(yazi.data.tarih)}</time><span>{sureYaz(yazi.body)}</span></p>
+      <p class="kunye"><time datetime={isoGun(yazi.data.tarih)}>{tarihYaz(yazi.data.tarih)}</time><span>{sureYaz(yazi.body)}</span>{Ingilizce && <a href="#english" lang="en">English below</a>}</p>
       <div class="metin"><Content /></div>
     </article>
+    {Ingilizce && (
+      <article class="yazi ceviri" id="english" lang="en">
+        <h2>{ingilizce.data.baslik}</h2>
+        <div class="metin"><Ingilizce /></div>
+      </article>
+    )}
   </main>
   <nav class="govde son" aria-label="Diğer yazılar">
     <a href="/">Bütün yazılar</a>
