@@ -22,7 +22,7 @@ function kur(kod: HTMLElement) {
   etiket.className = 'imlec';
   const ad = document.createElement('span');
   ad.className = 'gizli';
-  ad.textContent = 'terminale bir komut yaz';
+  ad.textContent = 'Terminale bir komut yaz';
   const giris = document.createElement('input');
   Object.assign(giris, { type: 'text', autocomplete: 'off', spellcheck: false, maxLength: 80, enterKeyHint: 'send' });
   giris.setAttribute('autocapitalize', 'off');

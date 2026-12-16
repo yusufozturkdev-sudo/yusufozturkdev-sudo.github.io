@@ -1,8 +1,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export const SITE = {
-  ad: 'yusuf öztürk',
-  tanim: 'yazılım mühendisliği öğrencisiyim, siber güvenlik öğreniyorum. takıldığım yerleri buraya yazıyorum.',
+  ad: 'Yusuf Öztürk',
+  tanim: 'Yazılım mühendisliği öğrencisiyim, siber güvenlik öğreniyorum. Takıldığım yerleri buraya yazıyorum.',
   github: 'https://github.com/yusufozturkdev-sudo',
   linkedin: 'https://www.linkedin.com/in/yusufozturkdev',
 };
@@ -16,12 +16,12 @@ export async function yazilariGetir(): Promise<Yazi[]> {
 }
 
 export const tarihYaz = (t: Date) =>
-  t.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).toLocaleLowerCase('tr');
+  t.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 export const isoGun = (t: Date) => t.toISOString().slice(0, 10);
 
 /** Dakikada 200 kelimeyle okuma süresi. */
 export const sureYaz = (metin = '') => `${Math.max(1, Math.round(metin.split(/\s+/).filter(Boolean).length / 200))} dakikalık yazı`;
 
-const SIRA = ['ilk', 'ikinci', 'üçüncü', 'dördüncü', 'beşinci', 'altıncı', 'yedinci', 'sekizinci', 'dokuzuncu', 'onuncu'];
+const SIRA = ['İlk', 'İkinci', 'Üçüncü', 'Dördüncü', 'Beşinci', 'Altıncı', 'Yedinci', 'Sekizinci', 'Dokuzuncu', 'Onuncu'];
 export const siraYaz = (n: number) => `${SIRA[n - 1] ?? `${n}.`} yazı`;

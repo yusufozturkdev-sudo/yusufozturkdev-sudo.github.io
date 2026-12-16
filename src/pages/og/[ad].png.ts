@@ -10,7 +10,7 @@ const fonts = (['baslik-latin', 'baslik-tr', 'metin-latin', 'metin-tr'] as const
 
 export async function getStaticPaths() {
   const yazilar = await yazilariGetir();
-  return [{ params: { ad: 'ana' }, props: { baslik: SITE.ad, alt: 'blog' } }, ...yazilar.map((y) => ({ params: { ad: y.id }, props: { baslik: y.data.baslik, alt: SITE.ad } }))];
+  return [{ params: { ad: 'ana' }, props: { baslik: SITE.ad, alt: 'Blog' } }, ...yazilar.map((y) => ({ params: { ad: y.id }, props: { baslik: y.data.baslik, alt: SITE.ad } }))];
 }
 
 export async function GET({ props }: { props: { baslik: string; alt: string } }) {

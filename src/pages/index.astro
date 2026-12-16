@@ -9,7 +9,7 @@ const yazilar = await yazilariGetir();
     <p class="tanim">{SITE.tanim}</p>
 
     <ol class="liste">
-      <li><span class="gun">yarın</span><span class="sirada">{siraYaz(yazilar.length + 1)}</span></li>
+      <li><span class="gun">Yarın</span><span class="sirada">{siraYaz(yazilar.length + 1)}</span></li>
       {yazilar.map((y) => (
         <li>
           <time datetime={isoGun(y.data.tarih)}>{tarihYaz(y.data.tarih)}</time>
@@ -18,11 +18,11 @@ const yazilar = await yazilariGetir();
       ))}
     </ol>
 
-    <p class="isik-notu">yazmadıkça bu sayfa kararıyor. <span id="son-yazi">{yazilar[0] && `son yazı: ${tarihYaz(yazilar[0].data.tarih)}.`}</span></p>
-    <nav class="baglar" aria-label="başka yerler">
-      <a href={SITE.linkedin} rel="me">linkedin</a>
-      <a href={SITE.github} rel="me">github</a>
-      <a href="/rss.xml">rss</a>
+    <p class="isik-notu">Yazmadıkça bu sayfa kararıyor. <span id="son-yazi">{yazilar[0] && `Son yazı: ${tarihYaz(yazilar[0].data.tarih)}.`}</span></p>
+    <nav class="baglar" aria-label="Başka yerler">
+      <a href={SITE.linkedin} rel="me">LinkedIn</a>
+      <a href={SITE.github} rel="me">GitHub</a>
+      <a href="/rss.xml">RSS</a>
     </nav>
   </main>
 </Sayfa>

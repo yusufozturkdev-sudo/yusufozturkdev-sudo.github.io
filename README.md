@@ -1,4 +1,4 @@
-# yusuf öztürk, blog
+# Yusuf Öztürk, blog
 
 Yayındaki adres: https://yusufozturkdev-sudo.github.io
 
@@ -8,7 +8,7 @@ Yayındaki adres: https://yusufozturkdev-sudo.github.io
 
 Sitede renk yok, sadece ışık var. Yeni yazı gelince sayfa tam parlar. İlk 14 gün öyle kalır, sonra 60. güne kadar yavaşça kararır. Eski yazılar yenilerden daha sönüktür. En sönük hali bile okunur (kontrast en az 4,5:1).
 
-Listenin başında hep "yarın" yazan bir satır durur. İlk yazıyı okuyan sebebini bilir.
+Listenin başında hep "Yarın" yazan bir satır durur. İlk yazıyı okuyan sebebini bilir.
 
 Yazılardaki terminal gerçekten çalışır. `ders çalış` yazınca tanımaz, `10 dakika linux çalış` yazınca tanır.
 
@@ -19,8 +19,8 @@ Yazılardaki terminal gerçekten çalışır. `ders çalış` yazınca tanımaz,
 
    ```
    ---
-   baslik: bandit'te ilk beş seviye
-   ozet: linkedin'de ve aramada görünecek bir iki cümle
+   baslik: Bandit'te ilk beş seviye
+   ozet: LinkedIn'de ve aramada görünecek bir iki cümle
    tarih: 2027-01-02
    ---
    ```
@@ -65,7 +65,7 @@ Site dışarıdan hiçbir dosya yüklemez, çerez ve takip kullanmaz. Sıkı bir
 
 ---
 
-# yusuf öztürk, blog (English)
+# Yusuf Öztürk, blog (English)
 
 A personal blog in Turkish, built with Astro and hosted on GitHub Pages.
 

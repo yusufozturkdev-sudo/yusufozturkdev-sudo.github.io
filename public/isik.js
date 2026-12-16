@@ -9,6 +9,6 @@
   kok.style.setProperty('--isik', String(Math.min(1, Math.max(0, 1 - (gun - 14) / 46))));
   addEventListener('DOMContentLoaded', () => {
     const not = document.getElementById('son-yazi');
-    if (not) not.textContent = gun === 0 ? 'son yazı bugün geldi.' : gun === 1 ? 'son yazı dün geldi.' : `son yazı ${gun} gün önce geldi.`;
+    if (not) not.textContent = gun === 0 ? 'Son yazı bugün geldi.' : gun === 1 ? 'Son yazı dün geldi.' : `Son yazı ${gun} gün önce geldi.`;
   });
 })();

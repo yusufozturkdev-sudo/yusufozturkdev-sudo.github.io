@@ -19,10 +19,10 @@ const { Content } = await render(yazi);
       <div class="metin"><Content /></div>
     </article>
   </main>
-  <nav class="govde son" aria-label="diğer yazılar">
-    <a href="/">bütün yazılar</a>
-    {eski && <a href={`/${eski.id}/`}>önceki: {eski.data.baslik}</a>}
-    {yeni && <a href={`/${yeni.id}/`}>sonraki: {yeni.data.baslik}</a>}
+  <nav class="govde son" aria-label="Diğer yazılar">
+    <a href="/">Bütün yazılar</a>
+    {eski && <a href={`/${eski.id}/`}>Önceki: {eski.data.baslik}</a>}
+    {yeni && <a href={`/${yeni.id}/`}>Sonraki: {yeni.data.baslik}</a>}
   </nav>
   <script src="../scripts/terminal.ts"></script>
 </Sayfa>

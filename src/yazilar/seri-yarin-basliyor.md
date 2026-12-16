@@ -1,42 +1,42 @@
 ---
-baslik: seri yarın başlıyor
-ozet: hayatındaki en önemli şeylerin hepsi yarın başlıyor. ya tembel değildiysen, ya sadece yanlış komutu yazdıysan?
+baslik: Seri yarın başlıyor
+ozet: Hayatındaki en önemli şeylerin hepsi yarın başlıyor. Peki ya tembel değilsen? Ya sadece yanlış komutu yazdıysan?
 tarih: 2026-12-16
 ---
 
-hayatındaki en önemli şeylerin hepsi yarın başlıyor.
+Hayatındaki en önemli şeylerin hepsi yarın başlıyor.
 
-spor pazartesiye. ders yarın sabaha, kafa daha dinçken. o proje desen, şu hafta bir bitsin hele. hiçbirinden vazgeçmedin aslında, hepsi sırada bekliyor. sen de her gece yatağa, sabah bambaşka biri olarak uyanacakmışsın gibi giriyorsun.
+Spor pazartesiye. Ders yarın sabaha, kafa daha dinçken. O proje desen, şu hafta bir bitsin hele. Hiçbirinden vazgeçmedin aslında; hepsi sırada bekliyor. Sen de her gece yatağa, sabah bambaşka biri olarak uyanacakmışsın gibi giriyorsun.
 
-yukarıdan konuşmuyorum, merak etme. geçen akşam bir yapay zekâ bana "bugünkü işini yaptın mı?" diye sordu. verdiğim cevap şu: "seri yarın başlıyor." üstelik aynı akşam ona bahanelerin geçici, sorunun ise daima kalıcı olduğunu anlatan da bendim. bilgeliğe bak.
+Yukarıdan konuşmuyorum, merak etme. Geçen akşam bir yapay zekâ bana "Bugünkü işini yaptın mı?" diye sordu. Verdiğim cevap şu: "Seri yarın başlıyor." Üstelik aynı akşam ona bahanelerin geçici, sorunun ise daima kalıcı olduğunu anlatan da bendim. Bilgeliğe bak.
 
-benim bahanem biraz da havalıydı. arkadaşlarım beni "zeki ama az çalışan" diye anlatır, kulağa iltifat gibi gelir. o laf benim sonumu getirdi. zaten zekiyim dedim, yerimden kalkmadım. sonra benden çok çalışanlar önüme geçti ve işin acı tarafı, hak etmişlerdi. çalışmadan zeki olmak, garajdan hiç çıkmayan arabanın hızıyla övünmek gibi bir şeymiş.
+Benim bahanem biraz da havalıydı. Arkadaşlarım beni "zeki ama çalışmıyor" diye anlatır, kulağa iltifat gibi gelir. O laf benim sonumu getirdi. "Zaten zekiyim" dedim, yerimden kalkmadım. Sonra benden çok çalışanlar tek tek önüme geçti; işin en acı tarafıysa, bunu sonuna kadar hak etmişlerdi. Çalışmadan zeki olmak, garajdan hiç çıkmayan bir arabanın hızıyla övünmek gibi bir şeymiş.
 
-ama ortada bir tuhaflık var. ben stajda gayet güzel çalışıyordum. aynı ben, aynı kafa. tek fark, orada ne yapacağımı biliyordum: şu ekran değişecek, şu kod düzelecek. sıra derse gelince kendime sadece "ders çalış" diyordum. neyi, neresinden, ne zamana kadar? cevap yok. cevap olmayınca kitabın kapağı da açılmıyor.
+Ama ortada bir tuhaflık var. Ben stajda gayet güzel çalışıyordum. Aynı ben, aynı kafa. Tek fark, orada ne yapacağımın belli olmasıydı: Şu ekran değişecek, şu kod düzelecek. Sıra derse gelince kendime sadece "ders çalış" diyordum. Neyi, neresinden, ne zamana kadar? Cevap yok. Cevap olmayınca o kitabın kapağı da açılmıyor.
 
-bu aralar linux öğreniyorum. terminal diye siyah bir ekran var, komut yazıyorsun, yapıyor. anlamadığı bir şey yazarsan da hiç nazlanmıyor, yüzüne söylüyor. oraya "ders çalış" yazsan alacağın cevap şu:
+Bu aralar Linux öğreniyorum. Terminal diye siyah bir ekran var; komut yazıyorsun, yapıyor. Anlamadığı bir şey yazarsan da hiç nazlanmıyor, pat diye yüzüne söylüyor. Oraya "ders çalış" yazsan alacağın cevap net:
 
 ```terminal
 $ ders çalış
 ders: command not found
 ```
 
-böyle bir komut yok yani. kimse de dönüp bilgisayara tembel demiyor. herkes biliyor ki sorun yazdığın şeyde.
+Böyle bir komut yok yani. Ve kimse de dönüp bilgisayara "tembel" demiyor. Herkes biliyor ki sorun makinede değil, yazdığın şeyde.
 
-meğer ben yıllarca kafama olmayan bir komutu yazıp yazıp, çalışmadı diye kendime kızmışım.
+Meğer ben yıllarca kendi kafama olmayan bir komutu yazıp yazıp, çalışmadı diye kendime kızmışım.
 
-şunu bir düşün. belki sana da hep tembel dediler. belki bir yerden sonra sen de inandın. ya tembel değildiysen? ya sadece yanlış komutu yazdıysan?
+Şunu bir düşün. Belki sana da hep tembel dediler, belki bir yerden sonra buna sen de inandın. Peki ya tembel değilsen? Ya sadece yanlış komutu yazdıysan?
 
-peki doğru komut neye benziyor? cevap hiç beklemediğin bir yerden geliyor: naruto. evet, turuncu eşofmanlı olan.
+Peki doğru komut neye benziyor? Cevap hiç beklemediğin bir yerden geliyor: Naruto. Evet, şu turuncu eşofmanlı olan.
 
-naruto okulun parlak öğrencisi falan değil, mezuniyet sınavından çakıp duruyor. gel zaman git zaman ustası ona animenin en zor tekniklerinden birini öğretecek. "hadi oğlum, çok çalış" demiyor. eline bir su balonu veriyor: bunu patlat. o kadar. o patlayınca lastik top geliyor, sonra bir balon daha. çocuk koca tekniği böyle, balon balon öğreniyor.
+Naruto okulun parlak öğrencisi falan değil, mezuniyet sınavından çakıp duruyor. Gel zaman git zaman ustası ona animenin en zor tekniklerinden birini öğretecek. "Hadi oğlum, çok çalış" demiyor. Eline bir su balonu tutuşturuyor: "Bunu patlat." O kadar. O patlayınca lastik top geliyor, sonra bir balon daha. Çocuk o koca tekniği böyle, balon balon öğreniyor.
 
-bütün mesele burada. hayalin büyük olsun, çıta "idare eder" olmasın, "vay be" olsun. ama bugünkü işin bir su balonu kadar olsun. "bu sektöre adımı kazıyacağım" güzel bir hayal ama kafan onu çalıştıramaz. "terminali aç, şu tek komutu öğren" ise bir su balonu, kafan onu duyduğu an tanır. hayal seni yatakta gülümsetir, balon yataktan kaldırır.
+Bütün mesele burada. Hayalin büyük olsun; çıta "idare eder" değil, "vay be" olsun. Ama bugünkü işin bir su balonu kadar olsun. "Bu sektöre adımı kazıyacağım" harika bir hayal, ama kafan o komutu çalıştıramaz. "Terminali aç, şu tek komutu öğren" ise bir su balonudur; kafan onu duyduğu an tanır. Hayal seni yatakta gülümsetir, balon yataktan kaldırır.
 
-hadi bu sayfayı kapatmadan dene. ertelediğin tek bir işi düşün. ilk balonu ne? on dakikada patlayacak kadar küçük olsun. bulduysan yanına ne zaman ve nerede yapacağını da yaz.
+Hadi, bu sayfayı kapatmadan dene. Ertelediğin tek bir işi düşün. İlk balonu ne? On dakikada patlayacak kadar küçük olsun. Bulduysan yanına ne zaman ve nerede yapacağını da ekle.
 
-balon hemen patlamayacak, onu da söyleyeyim. ben daha ilkinin başındayım. sıkılacaksın. yandaki çoktan üçüncüye geçmiş olacak. tam o sırada içinden çok tanıdık bir ses "yarın devam ederiz" diyecek. bendekini iyi bilirim: en büyük düşmanım o, sesi de tıpatıp benimki.
+Balon hemen patlamayacak, onu da şimdiden söyleyeyim. Ben daha ilkinin başındayım. Sıkılacaksın. Yanındaki çoktan üçüncüye geçmiş olacak. Tam o sırada içinden çok tanıdık bir ses, "Yarın devam ederiz" diye fısıldayacak. Bendekini iyi bilirim; en büyük düşmanım o, sesi de tıpatıp benimki.
 
-bırak konuşsun. sen balonu patlat.
+Bırak konuşsun. Sen balonu patlat.
 
-seri bugün başlıyor.
+Seri bugün başlıyor.
