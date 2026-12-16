@@ -25,6 +25,12 @@ test('site içi bağlantıların hepsi bir dosyaya çıkıyor', () => {
     assert.ok(existsSync(d), `${s}: ${u} bulunamadı`);
   }
 });
+test('RSS okuyucular akışı bulur ama ziyaretçi ham XML sayfasına düşmez', () => {
+  for (const s of sayfalar) {
+    assert.match(oku(s), /<link rel="alternate" type="application\/rss\+xml"[^>]+href="\/rss\.xml"/, s);
+    assert.doesNotMatch(oku(s), /<a [^>]*href="[^"]*\.xml"/, s);
+  }
+});
 test('dışarıdan dosya yüklenmiyor ve güvenlik politikası var', () => {
   for (const s of sayfalar) {
     const h = oku(s);
