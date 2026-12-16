@@ -1,0 +1,43 @@
+---
+import '../styles/genel.css';
+import { SITE, yazilariGetir, isoGun } from '../site';
+
+interface Props { baslik?: string; aciklama?: string; gorsel?: string; tur?: 'website' | 'article'; tarih?: Date; dizinlenmesin?: boolean }
+const { baslik, aciklama = SITE.tanim, gorsel = '/og/ana.png', tur = 'website', tarih, dizinlenmesin = false } = Astro.props;
+const [sonYazi] = await yazilariGetir();
+const tamBaslik = baslik ? `${baslik}, ${SITE.ad}` : SITE.ad;
+const adres = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="tr" data-son={sonYazi && isoGun(sonYazi.data.tarih)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tamBaslik}</title>
+    <meta name="description" content={aciklama} />
+    {dizinlenmesin ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={adres} />}
+    <meta name="theme-color" content="#000000" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="icon" href="/simge.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={SITE.ad} href="/rss.xml" />
+    <link rel="preload" href="/fonts/commissioner.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/commissioner-tr.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content={tur} />
+    <meta property="og:title" content={baslik ?? SITE.ad} />
+    <meta property="og:description" content={aciklama} />
+    <meta property="og:url" content={adres} />
+    <meta property="og:site_name" content={SITE.ad} />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content={new URL(gorsel, Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <meta name="author" content="Yusuf Öztürk" />
+    {tarih && <meta property="article:published_time" content={tarih.toISOString()} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline src="/isik.js"></script>
+  </head>
+  <body>
+    <a class="atla" href="#icerik">yazıya geç</a>
+    <slot />
+  </body>
+</html>

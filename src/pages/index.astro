@@ -1,0 +1,28 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import { SITE, yazilariGetir, tarihYaz, isoGun, siraYaz } from '../site';
+const yazilar = await yazilariGetir();
+---
+<Sayfa>
+  <main id="icerik" class="govde ev">
+    <h1 class="ad">{SITE.ad}</h1>
+    <p class="tanim">{SITE.tanim}</p>
+
+    <ol class="liste">
+      <li><span class="gun">yarın</span><span class="sirada">{siraYaz(yazilar.length + 1)}</span></li>
+      {yazilar.map((y) => (
+        <li>
+          <time datetime={isoGun(y.data.tarih)}>{tarihYaz(y.data.tarih)}</time>
+          <a href={`/${y.id}/`} data-yazi={y.id}>{y.data.baslik}</a>
+        </li>
+      ))}
+    </ol>
+
+    <p class="isik-notu">yazmadıkça bu sayfa kararıyor. <span id="son-yazi">{yazilar[0] && `son yazı: ${tarihYaz(yazilar[0].data.tarih)}.`}</span></p>
+    <nav class="baglar" aria-label="başka yerler">
+      <a href={SITE.linkedin} rel="me">linkedin</a>
+      <a href={SITE.github} rel="me">github</a>
+      <a href="/rss.xml">rss</a>
+    </nav>
+  </main>
+</Sayfa>

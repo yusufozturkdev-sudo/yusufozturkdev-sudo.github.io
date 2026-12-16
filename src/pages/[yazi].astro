@@ -1,0 +1,28 @@
+---
+import { render } from 'astro:content';
+import Sayfa from '../layouts/Sayfa.astro';
+import { SITE, yazilariGetir, tarihYaz, isoGun, sureYaz } from '../site';
+
+export async function getStaticPaths() {
+  const yazilar = await yazilariGetir();
+  return yazilar.map((yazi, i) => ({ params: { yazi: yazi.id }, props: { yazi, yeni: yazilar[i - 1], eski: yazilar[i + 1] } }));
+}
+const { yazi, yeni, eski } = Astro.props;
+const { Content } = await render(yazi);
+---
+<Sayfa baslik={yazi.data.baslik} aciklama={yazi.data.ozet} gorsel={`/og/${yazi.id}.png`} tur="article" tarih={yazi.data.tarih}>
+  <header class="govde ust"><a href="/">{SITE.ad}</a></header>
+  <main id="icerik" class="govde">
+    <article class="yazi">
+      <h1 data-yazi={yazi.id}>{yazi.data.baslik}</h1>
+      <p class="kunye"><time datetime={isoGun(yazi.data.tarih)}>{tarihYaz(yazi.data.tarih)}</time><span>{sureYaz(yazi.body)}</span></p>
+      <div class="metin"><Content /></div>
+    </article>
+  </main>
+  <nav class="govde son" aria-label="diğer yazılar">
+    <a href="/">bütün yazılar</a>
+    {eski && <a href={`/${eski.id}/`}>önceki: {eski.data.baslik}</a>}
+    {yeni && <a href={`/${yeni.id}/`}>sonraki: {yeni.data.baslik}</a>}
+  </nav>
+  <script src="../scripts/terminal.ts"></script>
+</Sayfa>
