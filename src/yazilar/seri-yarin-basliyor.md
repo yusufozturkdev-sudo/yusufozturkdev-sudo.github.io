@@ -27,7 +27,7 @@ Meğer ben yıllarca kendi kafama olmayan bir komutu yazıp yazıp, çalışmad�
 
 Şunu bir düşün. Belki sana da hep tembel dediler, belki bir yerden sonra buna sen de inandın. Peki ya tembel değilsen? Ya sadece yanlış komutu yazdıysan?
 
-Peki doğru komut neye benziyor? Cevap hiç beklemediğin bir yerden geliyor: Naruto. Evet, şu turuncu eşofmanlı olan.
+Doğru komut neye benziyor o zaman? Cevap hiç beklemediğin bir yerden geliyor: Naruto. Evet, şu turuncu eşofmanlı olan.
 
 Naruto okulun parlak öğrencisi falan değil, mezuniyet sınavından çakıp duruyor. Gel zaman git zaman ustası ona animenin en zor tekniklerinden birini öğretecek. "Hadi oğlum, çok çalış" demiyor. Eline bir su balonu tutuşturuyor: "Bunu patlat." O kadar. O patlayınca lastik top geliyor, sonra bir balon daha. Çocuk o koca tekniği böyle, balon balon öğreniyor.
 
