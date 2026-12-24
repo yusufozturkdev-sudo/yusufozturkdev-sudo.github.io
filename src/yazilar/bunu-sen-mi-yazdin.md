@@ -2,6 +2,7 @@
 baslik: bunu sen mi yazdın?
 ozet: yapay zekâmın kural dosyasına sıkıcı bir sayfa iki satır yazdı. sonra dönüp kendi kafamdakilere baktım. onları kim yazmış?
 tarih: 2026-12-24
+taslak: true
 ---
 
 tarayıcını açtın, ana sayfa değişmiş. bunu sen mi seçtin? yok.
