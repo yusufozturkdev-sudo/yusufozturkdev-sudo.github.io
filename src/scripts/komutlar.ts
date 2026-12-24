@@ -3,8 +3,10 @@ export type Dil = 'tr' | 'en';
 
 const CEVAPLAR: Record<Dil, Record<string, string>> = {
   tr: {
-    help: 'ls, whoami, date, sudo, clear\nbir de içinde süre olan her iş. örnek: 10 dakika ingilizce çalış',
-    ls: 'bahaneler/  seri-yarin-basliyor.txt  su-balonu*',
+    help: 'ls, cat, sil, whoami, date, sudo, clear\nbir de içinde süre olan her iş. örnek: 10 dakika ingilizce çalış',
+    ls: 'bahaneler/  kafam.txt  seri-yarin-basliyor.txt  su-balonu*',
+    cat: 'ben sayısalcı değilim.\nbenden yabancı dil olmaz.\nbu saatten sonra zor.',
+    rm: 'silindi. yarın geri gelirse bir daha sil.',
     whoami: 'misafir',
     pwd: '/home/misafir/ertelenenler',
     date: 'bugün',
@@ -13,8 +15,10 @@ const CEVAPLAR: Record<Dil, Record<string, string>> = {
     sureli: 'tamam, bunu tanıyorum. başla.',
   },
   en: {
-    help: 'ls, whoami, date, sudo, clear\nand any task with a time in it. try: read for 10 minutes',
-    ls: 'excuses/  the-streak-starts-tomorrow.txt  water-balloon*',
+    help: 'ls, cat, delete, whoami, date, sudo, clear\nand any task with a time in it. try: read for 10 minutes',
+    ls: 'excuses/  my_head.txt  the-streak-starts-tomorrow.txt  water-balloon*',
+    cat: 'i\'m not a math person.\ni\'m bad at languages.\nit\'s too late for me now.',
+    rm: 'deleted. if it comes back tomorrow, delete it again.',
     whoami: 'guest',
     pwd: '/home/guest/later',
     date: 'today',
@@ -31,7 +35,7 @@ const SURE: Record<Dil, RegExp> = {
 export function cevapla(girdi: string, dil: Dil = 'tr'): string {
   const komut = girdi.trim().replace(/\s+/g, ' ');
   const ilk = komut.toLowerCase().split(' ')[0];
-  const ad = ilk === 'yardım' || ilk === 'yardim' ? 'help' : ilk;
+  const ad = ilk === 'yardım' || ilk === 'yardim' ? 'help' : ilk === 'sil' || ilk === 'delete' ? 'rm' : ilk;
   if (ad !== 'sureli' && Object.hasOwn(CEVAPLAR[dil], ad)) return CEVAPLAR[dil][ad];
   if (SURE[dil].test(komut.toLocaleLowerCase(dil))) return CEVAPLAR[dil].sureli;
   return `${komut.split(' ')[0]}: command not found`;

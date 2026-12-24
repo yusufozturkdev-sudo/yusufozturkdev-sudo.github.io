@@ -28,3 +28,9 @@ test('İngilizce terminal İngilizce cevap verir', () => {
 test('nesne alanları komut sanılmaz', () => {
   for (const g of ['constructor', '__proto__', 'sureli', 'toString']) assert.equal(cevapla(g), `${g}: command not found`);
 });
+test('kafandaki dosya okunur ve silinir', () => {
+  assert.match(cevapla('cat kafam.txt'), /sayısalcı değilim/);
+  assert.match(cevapla('cat my_head.txt', 'en'), /math person/);
+  for (const g of ['sil 1', 'rm kafam.txt']) assert.match(cevapla(g), /^silindi/);
+  assert.match(cevapla('delete line 1', 'en'), /^deleted/);
+});
