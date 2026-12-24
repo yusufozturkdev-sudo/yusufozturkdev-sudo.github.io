@@ -45,10 +45,14 @@ that's how it gets in. it doesn't break the door. it sounds reasonable, and it s
 
 we put a doorman on the ai's door. claude and i built it together, yes, the same ai. it's called [notmyrule](https://github.com/yusufozturkdev-sudo/notmyrule). it doesn't check if a line is good or bad, because the bad ones sound reasonable too. it asks one thing: did you write that? same page, 20 more times. nobody said "yes." zero. no tea either.
 
-there isn't one for your head, sorry. you'll have to stand at that door yourself.
+there isn't one for your head, sorry. you'll have to stand at that door yourself. next time a voice inside says "i can't do this," don't argue about whether it's true. just ask: did i write that? if you didn't, delete it.
 
-so next time a voice inside says "i can't do this," don't argue about whether it's true. it's been sitting there for years, it talks better than you do. just ask:
+that was the easy part.
 
-did i write that?
+now think about that teacher, the one who doesn't even remember saying it. it was an ordinary tuesday. a bad mood, it slipped out, then home for dinner. you've been living with that sentence for years.
 
-if you didn't, delete it.
+you've said something to someone too. your little brother, your girlfriend, the kid who sat next to you. "give it here, you can't do it." you forgot it long ago.
+
+they didn't. they read it again this morning.
+
+did you write that?

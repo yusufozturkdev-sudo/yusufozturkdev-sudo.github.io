@@ -5,7 +5,7 @@ const CEVAPLAR: Record<Dil, Record<string, string>> = {
   tr: {
     help: 'ls, cat, sil, whoami, date, sudo, clear\nbir de içinde süre olan her iş. örnek: 10 dakika ingilizce çalış',
     ls: 'bahaneler/  kafam.txt  seri-yarin-basliyor.txt  su-balonu*',
-    cat: 'ben sayısalcı değilim.\nbenden yabancı dil olmaz.\nbu saatten sonra zor.',
+    cat: 'ben sayısalcı değilim.\nbenim dile yeteneğim yok.\nbu saatten sonra zor.',
     rm: 'silindi. yarın geri gelirse bir daha sil.',
     whoami: 'misafir',
     pwd: '/home/misafir/ertelenenler',
