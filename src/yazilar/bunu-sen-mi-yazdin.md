@@ -41,7 +41,7 @@ ilk satırı belki ortaokulda canı sıkkın bir hoca yazdı. bir kere söyledi,
 
 "ben yemem, her lafa inanmam" mı diyorsun? yukarıda araya bir cümle sıkıştırdım: "bir alışkanlık ancak 21 günde oturuyor." takıldıysan helal olsun. takılmadıysan okudun, geçtin.
 
-o satırı sana kim yazdı, biliyor musun? 1960'ta bir estetik cerrahı. adam "hastalar yeni yüzlerine aşağı yukarı 21 günde alışıyor" demiş. laf dönmüş dolaşmış, senin dosyana girmiş. sonra birileri oturup [gerçekten ölçmüş](https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit), ortalama 66 gün çıkmış. sen üçüncü haftada bırakıp "bende irade yok" dedin. o satırı da altına kendin ekledin.
+o satırı sana kim yazdı, biliyor musun? 1960'ta bir estetik cerrahı. adam "hastalar yeni yüzlerine aşağı yukarı 21 günde alışıyor" demiş. laf dönmüş dolaşmış, senin dosyana girmiş. sonra birileri oturup [gerçekten ölçmüş](https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/), ortalama 66 gün çıkmış. sen üçüncü haftada bırakıp "bende irade yok" dedin. o satırı da altına kendin ekledin.
 
 işte böyle giriyor. kapıyı kırmıyor. makul bir laf gibi, sen başka bir şeye bakarken araya karışıyor.
 

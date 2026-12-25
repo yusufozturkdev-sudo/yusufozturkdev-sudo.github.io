@@ -39,7 +39,7 @@ maybe a teacher in a bad mood wrote the first one, back in middle school. said i
 
 "not me, i don't believe everything i hear"? i slipped a sentence in up there: "a habit takes 21 days to stick." if you stopped at it, respect. if you didn't, you read it and moved on.
 
-do you know who wrote that line for you? a plastic surgeon, in 1960. he said his patients needed about 21 days to get used to their new face. the line went around and around and ended up in your file. later some people [actually measured it](https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit), and the average was 66 days. you quit in week three and said "i have no willpower." that line, you added yourself.
+do you know who wrote that line for you? a plastic surgeon, in 1960. he said his patients needed about 21 days to get used to their new face. the line went around and around and ended up in your file. later some people [actually measured it](https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/), and the average was 66 days. you quit in week three and said "i have no willpower." that line, you added yourself.
 
 that's how it gets in. it doesn't break the door. it sounds reasonable, and it slips by while you're looking at something else.
 
